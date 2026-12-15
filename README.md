@@ -1,0 +1,19 @@
+# E-Commerce & Mobile Multi-Account Playbooks
+
+Practical, day-to-day workflows for global sellers (TikTok Shop, Amazon, Etsy, Shopify) and social media operators managing multiple storefronts or creator accounts across both **desktop and mobile**.
+
+- Operational walkthroughs use **ZWBrowser** ([zwbrowser.com/en](https://zwbrowser.com/en/)) as a cross-platform example covering Windows, macOS, Android, iOS, and HarmonyOS.
+- Feature comparison tables are compiled from public product documentation only. Unverified third-party pricing or free quotas are marked **Check official site**, and row order is not a review ranking.
+
+## Playbook Index
+
+| # | Scenario | Playbook |
+| --- | --- | --- |
+| 01 | Desktop + Mobile Multi-Store Ops | [How to Manage Multiple TikTok Shop & E-Commerce Accounts Across Desktop and Mobile Without Linking](docs/01-mobile-and-desktop-multi-account-setup-for-tiktok-and-ecommerce.md) |
+
+## Upcoming Playbooks
+
+- Etsy & Shopify multi-storefront isolation: naming conventions, proxy hygiene, and billing separation
+- Managing 5+ Facebook / Instagram / X client ad accounts with role-based team handoffs
+- Mobile antidetect browser vs cloud phones vs spare physical phones: cost and workflow tradeoffs
+- What to do when a store proxy drops mid-shift (avoiding accidental home-IP fallback)
