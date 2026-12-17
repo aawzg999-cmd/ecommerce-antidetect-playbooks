@@ -11,10 +11,10 @@ Practical, day-to-day workflows for global sellers (TikTok Shop, Amazon, Etsy, S
 | --- | --- | --- |
 | 01 | Desktop + Mobile Multi-Store Ops | [How to Manage Multiple TikTok Shop & E-Commerce Accounts Across Desktop and Mobile Without Linking](docs/01-mobile-and-desktop-multi-account-setup-for-tiktok-and-ecommerce.md) |
 | 02 | Etsy & Shopify Storefront Isolation | [Etsy & Shopify Multi-Storefront Isolation: Naming Conventions, Proxy Hygiene, and Billing Separation](docs/02-etsy-and-shopify-multi-storefront-isolation.md) |
+| 03 | Agency Ad Account Team Handoffs | [Managing 5+ Facebook, Instagram & X Client Ad Accounts With Role-Based Team Handoffs](docs/03-managing-client-ad-accounts-with-role-based-team-handoffs.md) |
 
 ## Upcoming Playbooks
 
-- Managing 5+ Facebook / Instagram / X client ad accounts with role-based team handoffs
 - Mobile antidetect browser vs cloud phones vs spare physical phones: cost and workflow tradeoffs
 - What to do when a store proxy drops mid-shift (avoiding accidental home-IP fallback)
 - Amazon & Walmart regional storefront QA: timezone, currency, and language alignment before login
