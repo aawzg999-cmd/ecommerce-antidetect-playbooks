@@ -14,9 +14,10 @@ Practical, day-to-day workflows for global sellers (TikTok Shop, Amazon, Etsy, S
 | 03 | Agency Ad Account Team Handoffs | [Managing 5+ Facebook, Instagram & X Client Ad Accounts With Role-Based Team Handoffs](docs/03-managing-client-ad-accounts-with-role-based-team-handoffs.md) |
 | 04 | Mobile Setups & Cost Tradeoffs | [Mobile Antidetect Browser vs. Cloud Phones vs. Spare Physical Phones: Cost & Workflow Tradeoffs](docs/04-mobile-antidetect-browser-vs-cloud-phones-and-spare-phones.md) |
 | 05 | Mid-Shift Proxy Outage SOP | [What to Do When a Store Proxy Drops Mid-Shift (Without Triggering Home-IP Fallback)](docs/05-what-to-do-when-store-proxy-drops-mid-shift.md) |
+| 06 | Amazon & Walmart Regional QA | [Amazon & Walmart Regional Storefront QA: Timezone, Currency, and Language Alignment Before Login](docs/06-amazon-and-walmart-regional-storefront-qa-alignment.md) |
 
 ## Upcoming Playbooks
 
-- Amazon & Walmart regional storefront QA: timezone, currency, and language alignment before login
 - Holiday peak support playbook: separating VA order-fulfillment access from store owner billing settings
 - Preparing backup store profiles and cookie exports before an operator laptop upgrade or mobile device swap
+- Daily storefront patrol without extension bloat: using built-in media extraction and read-only checks safely
