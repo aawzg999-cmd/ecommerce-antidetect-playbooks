@@ -17,9 +17,10 @@ Practical, day-to-day workflows for global sellers (TikTok Shop, Amazon, Etsy, S
 | 06 | Amazon & Walmart Regional QA | [Amazon & Walmart Regional Storefront QA: Timezone, Currency, and Language Alignment Before Login](docs/06-amazon-and-walmart-regional-storefront-qa-alignment.md) |
 | 07 | Holiday Peak VA Delegation | [Holiday Peak Support Playbook: Separating VA Order-Fulfillment Access From Store Owner Billing Settings](docs/07-holiday-peak-va-order-fulfillment-vs-owner-billing-access.md) |
 | 08 | Laptop & Mobile Device Swap | [Preparing Backup Store Profiles & Cookie Exports Before a Laptop Upgrade or Mobile Device Swap](docs/08-backup-store-profiles-and-cookie-exports-for-device-swap.md) |
+| 09 | Clean Storefront Patrol Ops | [Daily Storefront Patrol Without Extension Bloat: Built-In Media Extraction and Read-Only Checks](docs/09-daily-storefront-patrol-without-extension-bloat.md) |
 
 ## Upcoming Playbooks
 
-- Daily storefront patrol without extension bloat: using built-in media extraction and read-only checks safely
 - TikTok Shop & creator studio cross-device workflows: coordinating desktop product uploads with mobile live ops
 - Post-handover cleanup: clearing stale storefront cache and site permissions without losing active marketplace logins
+- Setting up multi-store bookmark folders and quick-launch workflows across desktop and mobile shifts
