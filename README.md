@@ -19,8 +19,12 @@ Practical, day-to-day workflows for global sellers (TikTok Shop, Amazon, Etsy, S
 | 08 | Laptop & Mobile Device Swap | [Preparing Backup Store Profiles & Cookie Exports Before a Laptop Upgrade or Mobile Device Swap](docs/08-backup-store-profiles-and-cookie-exports-for-device-swap.md) |
 | 09 | Clean Storefront Patrol Ops | [Daily Storefront Patrol Without Extension Bloat: Built-In Media Extraction and Read-Only Checks](docs/09-daily-storefront-patrol-without-extension-bloat.md) |
 
+## Specialized Topic Playbooks (Companion Repositories)
+
+- **[TikTok Shop Multi-Account Guide (`aawzg999-cmd/tiktok-shop-multi-account-guide`)](https://github.com/aawzg999-cmd/tiktok-shop-multi-account-guide)** — Dedicated SOPs for separating regional TikTok Shop Seller Center storefronts (US / UK / SEA), affiliate & creator sample outreach seats, owner payout `Encrypted profile` locks, and mobile buyer-message workflows.
+
 ## Upcoming Playbooks
 
-- TikTok Shop & creator studio cross-device workflows: coordinating desktop product uploads with mobile live ops
 - Post-handover cleanup: clearing stale storefront cache and site permissions without losing active marketplace logins
 - Setting up multi-store bookmark folders and quick-launch workflows across desktop and mobile shifts
+- Multi-currency supplier sourcing & ad spy isolation without polluting active merchant sessions
