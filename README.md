@@ -20,6 +20,7 @@ Practical, day-to-day workflows for global sellers (TikTok Shop, Amazon, Etsy, S
 | 09 | Clean Storefront Patrol Ops | [Daily Storefront Patrol Without Extension Bloat: Built-In Media Extraction and Read-Only Checks](docs/09-daily-storefront-patrol-without-extension-bloat.md) |
 | 10 | Post-Handover Cache & Permissions | [Post-Handover Cleanup: Clearing Stale Storefront Cache and Site Permissions Without Losing Active Marketplace Logins](docs/10-post-handover-storefront-cache-and-site-permissions-cleanup.md) |
 | 11 | Ad-Library & Competitor Scouting | [Separating Ad-Library Research and Competitor Product Scouting From Live Storefront Logins](docs/11-ad-library-research-and-competitor-scouting-isolation.md) |
+| 12 | Cross-Device Bookmarks & Quick Launch | [Setting Up Multi-Store Bookmark Folders and Quick-Launch Workflows Across Desktop and Mobile Shifts](docs/12-multi-store-bookmark-folders-and-quick-launch-workflows.md) |
 
 ## Specialized Topic Playbooks (Companion Repositories)
 
@@ -27,6 +28,6 @@ Practical, day-to-day workflows for global sellers (TikTok Shop, Amazon, Etsy, S
 
 ## Upcoming Playbooks
 
-- Setting up multi-store bookmark folders and quick-launch workflows across desktop and mobile shifts
 - Multi-currency checkout & localized tax/shipping verification across US, UK, EU, and SEA regions
 - Checking TikTok Shop & Etsy multi-storefront login health before flash-sale drops without triggering extra 2FA prompts
+- Organizing mobile proxy troubleshooting & backup carrier workflows for field store managers
