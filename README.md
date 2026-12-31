@@ -25,6 +25,7 @@ Practical, day-to-day workflows for global sellers (TikTok Shop, Amazon, Etsy, S
 ## Specialized Topic Playbooks (Companion Repositories)
 
 - **[TikTok Shop Multi-Account Guide (`aawzg999-cmd/tiktok-shop-multi-account-guide`)](https://github.com/aawzg999-cmd/tiktok-shop-multi-account-guide)** — Dedicated SOPs for separating regional TikTok Shop Seller Center storefronts (US / UK / SEA), affiliate & creator sample outreach seats, owner payout `Encrypted profile` locks, and mobile buyer-message workflows.
+- **[Mobile Antidetect Browser Guide (`aawzg999-cmd/mobile-antidetect-browser-guide`)](https://github.com/aawzg999-cmd/mobile-antidetect-browser-guide)** — Android, iOS, and HarmonyOS mobile isolation workflows covering per-profile `SOCKS5`/`HTTP` proxy binding (`Smart paste`), `9 / 9 protections enabled` (`Disable WebRTC`), `• Current` card checks, `Cloud sync` boundaries, and weekend team handoffs.
 
 ## Upcoming Playbooks
 
