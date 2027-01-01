@@ -22,6 +22,7 @@ Practical, day-to-day workflows for global sellers (TikTok Shop, Amazon, Etsy, S
 | 11 | Ad-Library & Competitor Scouting | [Separating Ad-Library Research and Competitor Product Scouting From Live Storefront Logins](docs/11-ad-library-research-and-competitor-scouting-isolation.md) |
 | 12 | Cross-Device Bookmarks & Quick Launch | [Setting Up Multi-Store Bookmark Folders and Quick-Launch Workflows Across Desktop and Mobile Shifts](docs/12-multi-store-bookmark-folders-and-quick-launch-workflows.md) |
 | 13 | Cross-Device Customer Support Shifts | [Cross-Border Customer Support Shift Handoffs Across Windows, macOS, Android, iOS, and HarmonyOS Without Sharing Owner Passwords](docs/13-cross-border-customer-support-shift-handoffs-across-desktop-and-mobile.md) |
+| 14 | Multi-Currency Checkout & Tax QA | [Multi-Currency Checkout & Localized Tax/Shipping QA Across US, UK, EU, and SEA Regions](docs/14-multi-currency-checkout-and-localized-tax-shipping-qa.md) |
 
 ## Specialized Topic Playbooks (Companion Repositories)
 
@@ -30,6 +31,6 @@ Practical, day-to-day workflows for global sellers (TikTok Shop, Amazon, Etsy, S
 
 ## Upcoming Playbooks
 
-- Multi-currency checkout & localized tax/shipping verification across US, UK, EU, and SEA regions
 - Organizing mobile proxy troubleshooting & backup carrier workflows for field store managers
 - Handling marketplace appeal uploads and identity verification documents without contaminating active store profiles
+- Separating marketplace dispute evidence and chargeback logs across multi-store support teams
